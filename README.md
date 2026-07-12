@@ -1,4 +1,4 @@
-# 🚀 Insurance Claim Support AI Agent
+# 🚀 Enterprise AI Support Copilot
 
 An **Agentic AI-powered insurance claim support system** that combines **LangMem**, **Retrieval-Augmented Generation (RAG)**, and **LLM-powered agents** to help support teams generate **faster, policy-aware, and context-rich claim responses**.
 
